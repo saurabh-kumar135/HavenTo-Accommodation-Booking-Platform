@@ -1,8 +1,7 @@
 // API configuration for HavenToApp
-// Primary: Local Python FastAPI backend (via USB ADB reverse or tethering)
-// Fallback: Live Cloud backend on Render
+// Primary: AWS EC2 backend (via HTTPS Vercel proxy)
 export const LOCAL_URL = 'http://localhost:3009';
-export const CLOUD_URL = 'https://havento-accommodation-booking-platform.onrender.com';
+export const CLOUD_URL = 'https://havento1.vercel.app';
 export const API_URL = CLOUD_URL;
 
 export const getImageUrl = (imagePath) => {
